@@ -56,6 +56,40 @@ services, users, and appointments.
 - REST APIs
 - MVC Architecture
 
+## Screenshots
+
+### Landing Page
+![Landing Page](screenshots/Landing.png)
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Register Page
+![Register Page](screenshots/Register.png)
+
+### User Home
+![Home](screenshots/home.png)
+
+### Services Page
+![Services](screenshots/Services.png)
+
+### My Bookings
+![My Bookings](screenshots/MyBookings.png)
+
+### User Profile
+![Profile](screenshots/Profile.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/AdminDashboard.png)
+
+### Manage Services
+![Admin Services](screenshots/AdminServices.png)
+
+### Manage Bookings
+![Admin Bookings](screenshots/AdminBookings.png)
+
+### Manage Users
+![Admin Users](screenshots/AdminUsers.png)
 ## Installation
 
 Clone the repository:
